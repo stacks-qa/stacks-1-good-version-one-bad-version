@@ -12,7 +12,7 @@ component "vpc" {
   providers = {
     aws = provider.aws.this[each.value]
   }
-}
+
 
 component "instance" {
   source   = "./instance"
